@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Otieno Felix Opiyo — IT support, data entry, document processing and software projects.">
+  <title>Otieno Felix Opiyo | Portfolio</title>
+  <style>
+    :root { --ink:#172033; --muted:#596579; --blue:#2457a6; --pale:#eef4fc; --line:#dce4ef; --paper:#fff; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:#f5f7fb; color:var(--ink); font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; }
+    a { color:var(--blue); text-decoration:none; } a:hover { text-decoration:underline; }
+    .wrap { width:min(920px, calc(100% - 32px)); margin:38px auto; }
+    header { background:var(--paper); border:1px solid var(--line); border-radius:18px; padding:36px; box-shadow:0 12px 35px #15294a0a; }
+    .eyebrow { color:var(--blue); font-size:.78rem; font-weight:800; letter-spacing:.12em; text-transform:uppercase; }
+    h1 { margin:8px 0 4px; font-size:clamp(2rem,5vw,3rem); line-height:1.12; letter-spacing:-.04em; }
+    .role { color:var(--muted); font-weight:650; margin:0 0 18px; }
+    .intro { max-width:720px; color:#344054; margin:0; }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:24px; }
+    .btn { display:inline-block; padding:10px 16px; border-radius:9px; background:var(--blue); color:white; font-weight:700; }
+    .btn.secondary { background:var(--pale); color:var(--blue); border:1px solid #d5e2f5; }
+    section { margin-top:22px; background:var(--paper); border:1px solid var(--line); border-radius:16px; padding:26px 30px; }
+    h2 { font-size:1.15rem; margin:0 0 14px; letter-spacing:-.02em; }
+    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+    .skill { background:#f7f9fc; border:1px solid var(--line); padding:14px; border-radius:11px; }
+    .skill strong { display:block; margin-bottom:4px; }
+    .skill span { color:var(--muted); font-size:.94rem; }
+    .projects { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+    .project { border:1px solid var(--line); border-radius:12px; padding:18px; display:flex; flex-direction:column; }
+    .project h3 { margin:0 0 6px; font-size:1.02rem; }
+    .project p { margin:0 0 14px; color:var(--muted); font-size:.94rem; flex:1; }
+    .stack { color:#344054; font-size:.82rem; margin-bottom:12px; }
+    .note { color:var(--muted); font-size:.9rem; }
+    footer { text-align:center; color:var(--muted); padding:24px 8px 10px; font-size:.9rem; }
+    @media (max-width:650px) { .wrap{margin:16px auto}.grid,.projects{grid-template-columns:1fr} header{padding:26px 22px} section{padding:22px} }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="eyebrow">Professional portfolio</div>
+      <h1>Otieno Felix Opiyo</h1>
+      <p class="role">IT Support · Data Entry · Document Processing · Computer Science Student</p>
+      <p class="intro">I am a Computer Science diploma student at Kisii National Polytechnic. I work with digital documents and spreadsheets, provide basic computer assistance, and build software projects using modern web technologies. I am available for entry-level opportunities and independent assignments.</p>
+      <div class="actions">
+        <a class="btn" href="mailto:otienofelixopiyo254@gmail.com">Email me</a>
+        <a class="btn secondary" href="https://github.com/Otieno2" target="_blank" rel="noopener">View GitHub profile</a>
+        <a class="btn secondary" href="tel:+254186260423">Call +254 186260423</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Services and capabilities</h2>
+      <div class="grid">
+        <div class="skill"><strong>Data entry & spreadsheets</strong><span>Data entry, spreadsheet organisation, tables, sorting and basic Excel formulas.</span></div>
+        <div class="skill"><strong>Documents & PDFs</strong><span>Microsoft Word formatting, proofreading, document preparation and PDF handling.</span></div>
+        <div class="skill"><strong>Basic IT support</strong><span>Software installation and configuration, basic driver and operating-system troubleshooting, and general computer maintenance.</span></div>
+        <div class="skill"><strong>Web technologies</strong><span>HTML, CSS, JavaScript, TypeScript, React, Vite, Tailwind CSS, Git and GitHub; familiarity with Supabase and Firebase.</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Selected projects</h2>
+      <div class="projects">
+        <article class="project">
+          <h3>InfiniTechnologies</h3>
+          <p>A responsive technology-services website with service, pricing and FAQ sections, plus a quote-request form.</p>
+          <div class="stack">React · JavaScript · Vite · Tailwind CSS</div>
+          <a href="https://github.com/Otieno2/InfiniTechnologies" target="_blank" rel="noopener">View source on GitHub →</a>
+        </article>
+        <article class="project">
+          <h3>KNP-connect</h3>
+          <p>A student social-networking application with account sign-up and login, posts, likes, comments, profiles, following and messaging.</p>
+          <div class="stack">React · TypeScript · Vite · Tailwind CSS · Supabase</div>
+          <a href="https://github.com/Otieno2/KNP-connect" target="_blank" rel="noopener">View source on GitHub →</a>
+        </article>
+        <article class="project">
+          <h3>PhantomPay</h3>
+          <p>A digital-wallet prototype with Firebase sign-in and interface flows for transfers, deposits, withdrawals, savings and QR payments. It does not process live payments.</p>
+          <div class="stack">React · TypeScript · Vite · Firebase</div>
+          <a href="https://github.com/Otieno2/PhantomPay" target="_blank" rel="noopener">View source on GitHub →</a>
+        </article>
+      </div>
+      <p class="note">Project descriptions reflect the current portfolio information. Open each repository for source code and implementation details.</p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <strong>Diploma in Computer Science</strong><br>
+      Kisii National Polytechnic · 2025–2027 (expected completion)
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p style="margin:0 0 6px">Email: <a href="mailto:otienofelixopiyo254@gmail.com">otienofelixopiyo254@gmail.com</a></p>
+      <p style="margin:0 0 6px">Phone: <a href="tel:+254186260423">+254 186260423</a></p>
+      <p style="margin:0">GitHub: <a href="https://github.com/Otieno2" target="_blank" rel="noopener">github.com/Otieno2</a></p>
+    </section>
+    <footer>© 2026 Otieno Felix Opiyo · Portfolio</footer>
+  </main>
+</body>
+</html>
